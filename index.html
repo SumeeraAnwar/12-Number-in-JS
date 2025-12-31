@@ -1,13 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
+
 <body>
     <h1>Number in JS</h1>
+
+    <!-- // Question No:9 Round User Input
+// Take a number from a form input, round it, and display the result on the page. -->
+    <form>
+        <input type="number" placeholder="Enter your number" id="fullnum">
+        <br>
+        <button onclick="roundnumber()">Round it.</button>
+
+        <p id="output"></p>
+
+
+        <!-- // Question No:10 Dice Simulator
+         // Simulate a 6-sided dice roll (returns a number between 1 and 6). -->
+        <h1>Luddo game</h1>
+        <button onclick="dicerolling()">Play</button>
+
+
+        <!-- // Question No:12 Ceil Shopping Price
+        If the product price is $9.25, use Math.ceil() to charge the user $10. -->
+        <br>
+        <input type="number" id="price" placeholder="Enter your price">
+        <br>
+        <button onclick="Extracharges()">Extra Charges</button>
+
+        <p id="finalprice"></p>
+
+
+    </form>
     <script src="./app.js"></script>
 </body>
+
 </html>
